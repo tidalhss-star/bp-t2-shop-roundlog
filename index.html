@@ -26,25 +26,31 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "LocalBusiness",
-          "@id": "https://shop.roundlog.site/#localbusiness",
+          "@type": "Organization",
+          "@id": "https://shop.roundlog.site/#organization",
           "name": "영수증 프린터 고장 신호 분석소",
-          "image": "https://shop.roundlog.site/og-image.jpg",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "서울",
-            "addressCountry": "KR"
-          },
           "url": "https://shop.roundlog.site"
         },
         {
-          "@type": "Service",
-          "@id": "https://shop.roundlog.site/#service",
-          "name": "영수증 프린터 고장 및 용지 문제 자가 진단 가이드",
-          "provider": {
-            "@id": "https://shop.roundlog.site/#localbusiness"
-          },
-          "description": "영수증 프린터의 인쇄 흐림, 걸림 현상 발생 시 기기 결함과 소모품 문제를 구별하는 정밀 진단 기준을 제공합니다."
+          "@type": "Blog",
+          "@id": "https://shop.roundlog.site/#blog",
+          "name": "영수증 프린터 고장 신호 분석소",
+          "url": "https://shop.roundlog.site/",
+          "inLanguage": "ko-KR",
+          "publisher": {
+            "@id": "https://shop.roundlog.site/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://shop.roundlog.site/#webpage",
+          "url": "https://shop.roundlog.site/",
+          "name": "영수증 프린터 고장 신호 — 기기 vs 용지 원인 판별 및 상황별 대처 가이드",
+          "description": "영수증 프린터 인쇄가 흐려지거나 걸릴 때, 기기 고장인지 단순 용지 문제인지 판별하는 방법을 정리합니다. 매장 규모와 시간대별 맞춤형 해결책을 확인하세요.",
+          "inLanguage": "ko-KR",
+          "isPartOf": {
+            "@id": "https://shop.roundlog.site/#blog"
+          }
         },
         {
           "@type": "BreadcrumbList",
@@ -487,8 +493,14 @@
             }
         }
     </style>
-<style id="bpaas-reading-nav-style">.bpaas-reading-nav,.bpaas-buying-guides{width:min(100% - 28px,72rem);margin:16px auto;padding:14px 16px;border:1px solid #d5dce1;border-radius:12px;color:#182229;background:#fbfaf7;box-sizing:border-box;font:600 15px/1.5 system-ui,sans-serif}.bpaas-reading-nav{display:flex;flex-wrap:wrap;gap:7px 18px;align-items:center}.bpaas-reading-nav a,.bpaas-buying-guides a{color:#9d4410!important;text-decoration:underline;text-underline-offset:.16em}.bpaas-reading-nav a:focus-visible,.bpaas-buying-guides a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.bpaas-buying-guides h2{color:#182229;margin:0 0 7px;font:700 clamp(1.15rem,4vw,1.55rem)/1.25 system-ui,sans-serif}.bpaas-buying-guides ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:5px 20px;margin:0;padding-left:1.25em}.bpaas-buying-guides a{display:inline-block;padding:4px 0}.bpaas-reading-nav a{display:inline-flex;align-items:center;min-height:34px}</style></head>
-<body><nav aria-label="사이트 주요 메뉴" class="bpaas-reading-nav"><a href="/">홈</a><a href="#guides">구매 가이드</a><a href="/posts.html">전체 글</a><a href="/contact.html">문의</a></nav><section class="bpaas-buying-guides" id="guides" aria-label="구매 전 규격 가이드"><h2>구매 전 규격 가이드</h2><ul><li><a href="/posts/영수증-감열지-호환.html">감열지 호환</a></li><li><a href="/posts/바코드-라벨지-호환.html">바코드 라벨지</a></li><li><a href="/posts/바코드-스캐너-거치대.html">스캐너 거치대</a></li></ul></section>
+<style id="bpaas-reading-nav-style">.bpaas-reading-nav,.bpaas-buying-guides{width:min(100% - 28px,72rem);margin:16px auto;padding:14px 16px;border:1px solid #d5dce1;border-radius:12px;color:#182229;background:#fbfaf7;box-sizing:border-box;font:600 15px/1.5 system-ui,sans-serif}.bpaas-reading-nav{display:flex;flex-wrap:wrap;gap:7px 18px;align-items:center}.bpaas-reading-nav a,.bpaas-buying-guides a{color:#9d4410!important;text-decoration:underline;text-underline-offset:.16em}.bpaas-reading-nav a:focus-visible,.bpaas-buying-guides a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.bpaas-buying-guides h2{color:#182229;margin:0 0 7px;font:700 clamp(1.15rem,4vw,1.55rem)/1.25 system-ui,sans-serif}.bpaas-buying-guides ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:5px 20px;margin:0;padding-left:1.25em}.bpaas-buying-guides a{display:inline-block;padding:4px 0}.bpaas-reading-nav a{display:inline-flex;align-items:center;min-height:34px}</style><style data-post-index-reader-style="true">
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
+nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
+nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
+</style></head>
+<body><div data-post-index-navigation="true" aria-label="글 목록 안내"><a href="posts.html">글 목록</a></div><nav aria-label="사이트 주요 메뉴" class="bpaas-reading-nav"><a href="/">홈</a><a href="#guides">구매 가이드</a><a href="/posts.html">전체 글</a><a href="/contact.html">문의</a></nav><section class="bpaas-buying-guides" id="guides" aria-label="구매 전 규격 가이드"><h2>구매 전 규격 가이드</h2><ul><li><a href="/posts/영수증-감열지-호환.html">감열지 호환</a></li><li><a href="/posts/바코드-라벨지-호환.html">바코드 라벨지</a></li><li><a href="/posts/바코드-스캐너-거치대.html">스캐너 거치대</a></li></ul></section>
 
     <!-- Top Bar -->
     <header class="q-grid-do4c">
